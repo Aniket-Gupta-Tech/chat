@@ -23,7 +23,7 @@ const withRetry = async (fn, signal) => {
     } catch (err) {
       if (signal?.aborted || !isRetryable(err) || attempt >= MAX_RETRIES) throw err;
       await waitForOnline();
-      await sleep(Math.min(1000 * 2 ** attempt, 30000));
+      await sleep(Math.min(1000 * 2 ** attempt, 40000));
     }
   }
 };
