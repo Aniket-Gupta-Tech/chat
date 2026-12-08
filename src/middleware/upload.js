@@ -38,7 +38,7 @@ const BLOCKED_EXTENSIONS = [
   '.dll', '.vbs', '.jar', '.com', '.scr',
 ];
 
-export const MAX_FILE_SIZE = parseInt(process.env.MAX_FILE_SIZE || '414572800', 10); // 400MB default
+export const MAX_FILE_SIZE = parseInt(process.env.MAX_FILE_SIZE || '419430400', 10); // 400MB default
 export const CHUNK_SIZE = 10 * 1024 * 1024; // 10MB per chunk for resumable uploads
 
 export const uploadDir = path.resolve(process.env.UPLOAD_PATH || 'uploads');

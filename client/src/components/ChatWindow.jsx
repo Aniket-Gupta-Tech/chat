@@ -13,7 +13,7 @@ import { Button } from '@/components/ui/button';
 import { useToast } from '@/hooks/use-toast';
 import { formatDistanceToNow } from 'date-fns';
 
-const MAX_FILE_SIZE = 400 * 1024 * 1024; // 300 MB
+const MAX_FILE_SIZE = 400 * 1024 * 1024; // 400 MB
 
 export default function ChatWindow() {
   const {
